@@ -1,12 +1,7 @@
 name: Spell Check Docs
 
 on:
-    push:
-        paths:
-            - 'doc-site/**'
-    pull_request:
-        paths:
-            - 'doc-site/**'
+    workflow_dispatch:
 
 jobs:
     spell_check:

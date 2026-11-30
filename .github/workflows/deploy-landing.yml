@@ -19,11 +19,6 @@ name: Deploy landing
 # the verification step below.
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'landing/**'
-      - '.github/workflows/deploy-landing.yml'
   workflow_dispatch: {}
 
 # `pages` and `id-token` are what actions/deploy-pages needs; `contents: read`
