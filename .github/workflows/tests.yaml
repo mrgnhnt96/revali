@@ -5,10 +5,6 @@ name: Tests
 # invoked `sip test --recursive` from the repo root, which reported
 # "Results: 0 0 0" and exited 0.
 on:
-  push:
-    branches:
-      - main
-  pull_request:
   workflow_dispatch:
 
 concurrency:

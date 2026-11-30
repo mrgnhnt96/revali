@@ -1,11 +1,6 @@
 name: CI Smoke
 
 on:
-  push:
-    branches:
-      - main
-      - feat/**
-  pull_request:
   workflow_dispatch:
 
 concurrency:

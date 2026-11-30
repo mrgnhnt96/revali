@@ -40,11 +40,6 @@ name: Deploy docs
 # ============================================================================
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'doc-site/**'
-      - '.github/workflows/deploy-docs.yml'
   workflow_dispatch: {}
 
 # Read-only on purpose: this workflow writes to revali-docs with
